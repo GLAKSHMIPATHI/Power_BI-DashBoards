@@ -1,4 +1,4 @@
-# Data Jobs DashBoard w/ power Bi
+# Data Jobs DashBoard
 
 ![Dashboard Page 1](/Images/Project%201%20-%20Page%201.png)
 
